@@ -15,7 +15,6 @@ import {
   ArrowUpRight,
   Download,
   Code2,
-  Palette,
   Wrench,
   Globe,
   MoveUpRight,
@@ -259,6 +258,32 @@ const projects = [
     ],
     category: "UI / Landing Pages",
     link: "https://architecture-file.vercel.app/",
+  },
+  {
+    title: "BikerZone",
+    description:
+      "A responsive motorcycle-focused website designed to deliver an engaging and user-friendly browsing experience. The application features a modern interface for showcasing motorcycles, highlighting product information, and helping users explore available collections. Built with React, the project demonstrates component-based development, reusable UI elements, dynamic content rendering, responsive layouts, and modern frontend design practices. It reflects practical frontend development skills with an emphasis on clean visual presentation, intuitive navigation, and an enjoyable user experience across desktop and mobile devices.",
+    image: "/bikerzone.png",
+    tags: [
+      "React",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Responsive Design",
+      "Mobile-First Design",
+      "Component-Based Architecture",
+      "Reusable Components",
+      "Dynamic Rendering",
+      "Motorcycle Showcase",
+      "Product Presentation",
+      "UI/UX Design",
+      "Interactive User Interface",
+      "Frontend Development",
+      "Vercel Deployment",
+    ],
+    category: "React Apps",
+    link: "YOUR_BIKERZONE_LIVE_URL",
   },
   {
     title: "Subscription & Pricing Website",
@@ -581,58 +606,105 @@ const skillGroups = [
   {
     title: "Frontend Development",
     description:
-      "Building responsive interfaces with reusable components, smooth navigation, and thoughtful user experiences.",
+      "Creating responsive interfaces with React, Next.js, modern styling tools, and reusable components.",
     icon: Code2,
+    accent: "pink",
     skills: [
-      "React Hooks",
-      "React Context API",
-      "React Router",
-      "React Hook Form",
-      "Axios",
-      "DaisyUI",
-      "HeroUI",
-      "Gravity UI",
-      "SweetAlert2",
-      "HTML5",
-      "CSS3",
-      "Responsive Design",
+      { name: "HTML5", icon: "devicon-html5-plain colored", mark: "H5" },
+      { name: "CSS3", icon: "devicon-css3-plain colored", mark: "C3" },
+      {
+        name: "JavaScript",
+        icon: "devicon-javascript-plain colored",
+        mark: "JS",
+      },
+      { name: "React", icon: "devicon-react-original colored", mark: "R" },
+      { name: "Next.js", icon: "devicon-nextjs-original", mark: "N" },
+      { name: "Vite", icon: "devicon-vitejs-plain colored", mark: "V" },
+      {
+        name: "Tailwind CSS",
+        icon: "devicon-tailwindcss-original colored",
+        mark: "TW",
+      },
+      {
+        name: "React Router",
+        icon: "devicon-react-original colored",
+        mark: "RR",
+      },
+      {
+        name: "React Hooks",
+        icon: "devicon-react-original colored",
+        mark: "RH",
+      },
+      {
+        name: "Context API",
+        icon: "devicon-react-original colored",
+        mark: "CA",
+      },
+      {
+        name: "React Hook Form",
+        icon: "devicon-react-original colored",
+        mark: "RF",
+      },
+      { name: "Axios", icon: "devicon-axios-plain colored", mark: "AX" },
+      { name: "DaisyUI", icon: "", mark: "UI" },
+      { name: "HeroUI", icon: "", mark: "H" },
+      { name: "Gravity UI", icon: "", mark: "G" },
+      { name: "Framer Motion", icon: "", mark: "FM" },
+      { name: "GSAP", icon: "devicon-gsap-plain colored", mark: "GS" },
+      { name: "SweetAlert2", icon: "", mark: "SA" },
+      { name: "Lucide React", icon: "", mark: "LR" },
+      { name: "Responsive Design", icon: "", mark: "RD" },
     ],
   },
   {
-    title: "Backend & Data",
+    title: "Backend & Database",
     description:
-      "Learning how APIs, databases, authentication, and server-side technologies work together.",
+      "Building REST APIs, authentication flows, server-side applications, and database-driven features.",
     icon: Globe,
+    accent: "orange",
     skills: [
-      "Node.js",
-      "Express.js",
-      "Next.js",
-      "MongoDB",
-      "Firebase",
-      "Better Auth",
-      "REST APIs",
-      "JSON",
-      "Stripe",
+      { name: "Node.js", icon: "devicon-nodejs-plain colored", mark: "N" },
+      { name: "Express.js", icon: "devicon-express-original", mark: "EX" },
+      { name: "MongoDB", icon: "devicon-mongodb-plain colored", mark: "M" },
+      { name: "Firebase", icon: "devicon-firebase-plain colored", mark: "FB" },
+      { name: "Better Auth", icon: "", mark: "BA" },
+      { name: "JWT", icon: "", mark: "JWT" },
+      { name: "REST APIs", icon: "", mark: "API" },
+      { name: "JSON", icon: "", mark: "JS" },
+      { name: "Stripe", icon: "", mark: "S" },
+      { name: "TanStack Query", icon: "", mark: "TQ" },
     ],
   },
   {
     title: "Tools & Workflow",
     description:
-      "Using modern development tools to write, debug, manage, and deploy applications.",
+      "Managing code, debugging applications, testing APIs, and deploying projects with modern tools.",
     icon: Wrench,
+    accent: "blue",
     skills: [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Vercel",
-      "Netlify",
-      "Postman",
-      "npm",
-      "Tailwind CSS",
-      "HeroUI",
-      "Gravity UI",
-      "Firebase Console",
-      "MongoDB Atlas",
+      { name: "Git", icon: "devicon-git-plain colored", mark: "G" },
+      { name: "GitHub", icon: "devicon-github-original", mark: "GH" },
+      { name: "VS Code", icon: "devicon-vscode-plain colored", mark: "VS" },
+      { name: "Vercel", icon: "devicon-vercel-original", mark: "V" },
+      { name: "Netlify", icon: "devicon-netlify-plain colored", mark: "N" },
+      { name: "Postman", icon: "devicon-postman-plain colored", mark: "P" },
+      { name: "npm", icon: "devicon-npm-original-wordmark colored", mark: "N" },
+      { name: "Figma", icon: "devicon-figma-plain colored", mark: "F" },
+      {
+        name: "MongoDB Atlas",
+        icon: "devicon-mongodb-plain colored",
+        mark: "MA",
+      },
+      {
+        name: "Chrome DevTools",
+        icon: "devicon-chrome-plain colored",
+        mark: "CD",
+      },
+      {
+        name: "Firebase Console",
+        icon: "devicon-firebase-plain colored",
+        mark: "FC",
+      },
     ],
   },
 ];
@@ -767,8 +839,8 @@ function ProjectsSection() {
     <section id="projects" className="section projects-section">
       <div className="projects-top">
         <SectionHeading
-          number="03"
-          eyebrow="SELECTED WORK"
+          number="04"
+          eyebrow="PROJECTS"
           title="Things I've been building."
           description="A collection of projects where I've been learning, experimenting, and turning ideas into working experiences."
         />
@@ -1062,8 +1134,8 @@ function App() {
             </Reveal>
 
             <Reveal delay={0.2}>
-              <div className="about-index">03 / PERSONAL DETAILS</div>
-              <h3>A little more about me.</h3>
+              <div className="about-index">02 / PERSONAL INFORMATION</div>
+              <h3>About ME </h3>
 
               <div className="personal-details">
                 <div className="personal-detail">
@@ -1095,13 +1167,14 @@ function App() {
 
         <section id="skills" className="section skills-section">
           <SectionHeading
-            number="02"
-            eyebrow="MY TOOLKIT"
-            title="Skills that keep growing."
-            description="Technologies and tools I've been exploring through practice and project development."
+            number="03"
+            eyebrow="SKILLS & TOOLS"
+            title="Technologies I work with."
+            description="A growing collection of technologies, frameworks, and tools I use to build modern web applications."
           />
+
           <motion.div
-            className="skill-grid"
+            className="skill-groups"
             variants={stagger}
             initial={reduceMotion ? false : "hidden"}
             whileInView={reduceMotion ? undefined : "visible"}
@@ -1109,59 +1182,54 @@ function App() {
           >
             {skillGroups.map((group, index) => {
               const Icon = group.icon;
+
               return (
                 <motion.article
                   key={group.title}
-                  className="skill-card"
+                  className={`skill-group skill-${group.accent}`}
                   variants={reveal}
-                  whileHover={reduceMotion ? undefined : { y: -5 }}
                 >
-                  <div className="skill-card-heading">
-                    <div className="skill-icon">
+                  <div className="skill-group-header">
+                    <div className="skill-group-icon">
                       <Icon size={22} />
                     </div>
-                    <span className="skill-index">0{index + 1}</span>
+
+                    <div className="skill-group-info">
+                      <h3>{group.title}</h3>
+                      <p>{group.description}</p>
+                    </div>
+
+                    <span className="skill-group-number">0{index + 1}</span>
                   </div>
-                  <h3>{group.title}</h3>
-                  <p className="skill-description">{group.description}</p>
-                  <div className="tech-list">
+
+                  <div className="skill-items">
                     {group.skills.map((skill) => (
-                      <span key={skill}>{skill}</span>
+                      <div
+                        className="skill-item"
+                        key={skill.name}
+                        title={skill.name}
+                      >
+                        {skill.icon ? (
+                          <i
+                            className={`skill-tech-icon ${skill.icon}`}
+                            aria-hidden="true"
+                          />
+                        ) : (
+                          <span
+                            className="skill-tech-fallback"
+                            aria-hidden="true"
+                          >
+                            {skill.mark}
+                          </span>
+                        )}
+
+                        <span className="skill-item-name">{skill.name}</span>
+                      </div>
                     ))}
                   </div>
                 </motion.article>
               );
             })}
-
-            <motion.article
-              className="skill-card strengths-card"
-              variants={reveal}
-              whileHover={reduceMotion ? undefined : { y: -5 }}
-            >
-              <div className="skill-card-heading">
-                <div className="skill-icon">
-                  <Palette size={22} />
-                </div>
-                <span className="skill-index">04</span>
-              </div>
-              <h3>Other Strengths</h3>
-              <p className="skill-description">
-                Beyond coding, I value communication, analytical thinking, and
-                continuous learning.
-              </p>
-              <div className="tech-list">
-                {[
-                  "Problem Solving",
-                  "Analytical Thinking",
-                  "Research",
-                  "Writing",
-                  "Teamwork",
-                  "Continuous Learning",
-                ].map((skill) => (
-                  <span key={skill}>{skill}</span>
-                ))}
-              </div>
-            </motion.article>
           </motion.div>
         </section>
 
@@ -1169,8 +1237,8 @@ function App() {
 
         <section id="education" className="section education-section">
           <SectionHeading
-            number="04"
-            eyebrow="MY JOURNEY"
+            number="05"
+            eyebrow="My Academic Background"
             title="Learning is a long game."
             description="The academic milestones that have shaped my journey so far."
           />
@@ -1254,7 +1322,7 @@ function App() {
 
         <section id="contact" className="section contact-section">
           <Reveal>
-            <p className="eyebrow">05 — LET'S CONNECT</p>
+            <p className="eyebrow">#LET'S CONNECT</p>
             <h2>
               Have an idea?
               <br />
